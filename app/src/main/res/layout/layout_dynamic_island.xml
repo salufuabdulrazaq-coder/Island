@@ -3,7 +3,7 @@
     android:id="@+id/islandRoot"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
-    android:background="#000000"
+    android:background="@drawable/bg_island_pill"
     android:gravity="center_vertical"
     android:minHeight="36dp"
     android:orientation="horizontal"
